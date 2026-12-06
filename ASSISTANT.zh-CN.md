@@ -3,7 +3,7 @@
 用科技控制台、紫色玻璃质感与动态信息组件配合口播，适合技术与数据说明。
 
 模板与完整下载: https://motiongit.com/@adunext/template-04-dark-console
-版本: 2.7.21-alpha.2
+版本: 2.7.21-alpha.4
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料
